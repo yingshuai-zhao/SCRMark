@@ -4,8 +4,18 @@
 
 ## Introduction
 
-This repository contains a demo of the localization and decoding pipeline for the paper "SCRMark: Screen-Camera Robust Watermarking for Arbitrary Display Content". 
+This repository contains the official implementation for the paper titled "SCRMark: Screen-to-Camera Resilient Watermarking for Arbitrary Display Content".
 
-The pre-trained weights for the segmentation-based locator can be downloaded from: "https://pan.quark.cn/s/0f2350e574aa". Place the downloaded file into the "weights" folder.
+## Pre-trained Weights
 
-The complete official PyTorch implementation will be made available as soon as the paper is accepted.
+We provide the pre-trained weights. Download the entire folder from Google Drive:
+
+**[Download Pre-trained Weights]**
+[https://drive.google.com/drive/folders/1gn2SUT17scWcE1BE6ql-cEYIt3PQFH7P?usp=drive_link](https://drive.google.com/drive/folders/1gn2SUT17scWcE1BE6ql-cEYIt3PQFH7P?usp=drive_link)
+
+Put the downloaded files into the `./weights/` folder.
+
+## Test
+
+```bash
+python evaluate.py 

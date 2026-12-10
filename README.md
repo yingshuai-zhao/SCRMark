@@ -18,6 +18,7 @@ Put the downloaded files into the `./weights/` folder.
 ## Test
 
 ```bash
-python evaluate.py 
+python evaluate.py
+```
 
 Put original images in original_imgs/. Name them in numeric order (e.g. 1.png, 2.png, ...), since messages are matched by this index. To test screen-captured images, put them in captured_imgs/ and use the same filenames as their originals (e.g. 1.png → 1.png or 1.jpg, etc). If captured_imgs/ is empty, the script decodes the watermarked images in encoded_imgs/ instead. 
